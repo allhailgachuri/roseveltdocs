@@ -7,25 +7,26 @@
 
 ## 📋 Project Identity
 
-| Field | Detail |
-|---|---|
-| **Project Title** | Rosevelt Smart Security Operations Platform |
-| **Student** | Francis Rushion Gachuri |
-| **Admission Number** | 25/00459 |
-| **Email** | 2500459@students.kcau.ac.ke |
-| **Programme** | Bachelor of Science in Data Science |
-| **Institution** | KCA University, School of Technology |
-| **Supervisor** | Dr. Ivy Chela |
-| **Project Period** | May 2026 – November 2026 |
-| **Current Status** | 🟡 In Progress — Semester 1 |
+| Field                | Detail                                      |
+| -------------------- | ------------------------------------------- |
+| **Project Title**    | Rosevelt Smart Security Operations Platform |
+| **Student**          | Francis Rushion Gachuri                     |
+| **Admission Number** | 25/00459                                    |
+| **Email**            | 2500459@students.kcau.ac.ke                 |
+| **Programme**        | Bachelor of Science in Data Science         |
+| **Institution**      | KCA University, School of Technology        |
+| **Supervisor**       | Dr. Ivy Chela                               |
+| **Project Period**   | May 2026 – November 2026                    |
+| **Current Status**   | 🟡 In Progress — Semester 1                 |
 
 ---
 
 ## 🧭 What This Repository Is
 
-This repository is the **single source of truth for all project documentation** produced during the development of the Rosevelt Smart Security Operations Platform. Every formal document — from the initial proposal through to the final thesis — is stored here in versioned folders, in the order it was produced.
+This repository is the **single source of truth for all project documentation** produced during the development of the Rosevelt Smart Security Operations Platform. Every formal document — from the initial proposal through to the final thesis — is stored here and linked directly below by project phase.
 
 The platform itself (source code) lives in two separate repositories:
+
 - **`rosevelt-frontend`** — React TypeScript PWA, Admin Dashboard, and Client Portal (Lovable-generated, Vercel-deployed)
 - **`rosevelt-backend`** — Supabase migrations, Edge Functions, and Python ML service (Railway-deployed)
 
@@ -37,24 +38,24 @@ The Rosevelt Smart Security Operations Platform solves a real and documented pro
 
 The platform integrates **10 functional modules** across 3 user surfaces:
 
-| Module | Priority | Status |
-|---|---|---|
-| QR Checkpoint Patrol Verification | Essential | 🔨 In Progress |
+| Module                                          | Priority  | Status         |
+| ----------------------------------------------- | --------- | -------------- |
+| QR Checkpoint Patrol Verification               | Essential | 🔨 In Progress |
 | Real-Time Control Room Dashboard (Live GPS Map) | Essential | 🔨 In Progress |
-| Incident Reporting with Photo Evidence | Essential | 🔨 In Progress |
-| SOS / Panic Alert System | Essential | 🔨 In Progress |
-| Geofenced Shift Scheduling | Essential | 📐 Designed |
-| Isolation Forest ML Anomaly Detection + SHAP | Essential | 📐 Designed |
-| M-Pesa Daraja Client Billing | Desirable | 📐 Designed |
-| Client Portal (Patrol Proof + Invoices) | Desirable | 📐 Designed |
-| Equipment & Asset Register | Desirable | 📐 Designed |
-| Guard Recruitment & Vetting Pipeline | Future | 📋 Planned |
+| Incident Reporting with Photo Evidence          | Essential | 🔨 In Progress |
+| SOS / Panic Alert System                        | Essential | 🔨 In Progress |
+| Geofenced Shift Scheduling                      | Essential | 📐 Designed    |
+| Isolation Forest ML Anomaly Detection + SHAP    | Essential | 📐 Designed    |
+| M-Pesa Daraja Client Billing                    | Desirable | 📐 Designed    |
+| Client Portal (Patrol Proof + Invoices)         | Desirable | 📐 Designed    |
+| Equipment & Asset Register                      | Desirable | 📐 Designed    |
+| Guard Recruitment & Vetting Pipeline            | Future    | 📋 Planned     |
 
 ---
 
 ## 🗂️ Document Index
 
-All documents are stored in numbered folders. Click any document name to navigate to it.
+All documents are stored directly in the repository root and grouped below by project phase. Click any document name to open the file.
 
 ---
 
@@ -62,11 +63,12 @@ All documents are stored in numbered folders. Click any document name to navigat
 
 > **The project proposal** submitted for supervisor approval before development began. Covers the problem statement, objectives, literature review, methodology, budget, and project schedule.
 
-| Document | Version | Date | Status |
-|---|---|---|---|
-| [Rosevelt_Proposal_v1.0.docx](./01-proposal/Rosevelt_Proposal_v1.0.docx) | v1.0 | 22 June 2026 | ✅ Submitted |
+| Document                                                                                                                 | Version | Date         | Status       |
+| ------------------------------------------------------------------------------------------------------------------------ | ------- | ------------ | ------------ |
+| [Rosevelt_Smart_Security_Operations_Platform_Proposal.docx](./Rosevelt_Smart_Security_Operations_Platform_Proposal.docx) | v1.0    | 22 June 2026 | ✅ Submitted |
 
 **What it contains:**
+
 - Background on Rosevelt Security Services and the Kenyan private security sector
 - Five documented operational problem statements with statistics and citations
 - Four system objectives and five research objectives
@@ -80,13 +82,14 @@ All documents are stored in numbered folders. Click any document name to navigat
 
 ### 📁 02 — Requirements
 
-> **The System Requirements Specification (SRS)** defines *what* the system must do. It is the technical contract between the developer and the client, and the validation baseline for all testing.
+> **The System Requirements Specification (SRS)** defines _what_ the system must do. It is the technical contract between the developer and the client, and the validation baseline for all testing.
 
-| Document | Version | Date | Status |
-|---|---|---|---|
-| [Rosevelt_SRS_v1.0.docx](./02-requirements/Rosevelt_SRS_v1.0.docx) | v1.0 | 22 June 2026 | ✅ Submitted |
+| Document                                           | Version | Date         | Status       |
+| -------------------------------------------------- | ------- | ------------ | ------------ |
+| [Rosevelt_SRS_v1.0.docx](./Rosevelt_SRS_v1.0.docx) | v1.0    | 22 June 2026 | ✅ Submitted |
 
 **What it contains:**
+
 - Purpose, intended audience, and project scope (in-scope and out-of-scope)
 - Product perspective with external interfaces table (Daraja, Africa's Talking, Supabase, Leaflet, etc.)
 - 10-module feature summary table
@@ -104,13 +107,14 @@ All documents are stored in numbered folders. Click any document name to navigat
 
 ### 📁 03 — Design
 
-> **The Software Design Specification (SDS)** defines *how* the system is built. It covers four design models: data design, architectural and component-level design, user interface design, and testing strategy.
+> **The Software Design Specification (SDS)** defines _how_ the system is built. It covers four design models: data design, architectural and component-level design, user interface design, and testing strategy.
 
-| Document | Version | Date | Status |
-|---|---|---|---|
-| [Rosevelt_SDS_v1.0.docx](./03-design/Rosevelt_SDS_v1.0.docx) | v1.0 | 22 July 2026 | ✅ Submitted |
+| Document                                           | Version | Date         | Status       |
+| -------------------------------------------------- | ------- | ------------ | ------------ |
+| [Rosevelt_SDS_v1.0.docx](./Rosevelt_SDS_v1.0.docx) | v1.0    | 22 July 2026 | ✅ Submitted |
 
 **What it contains:**
+
 - Goals, objectives, and scope ranking table (Essential / Desirable / Future)
 - Software context and major constraints (7 architectural constraints)
 - **Section 2 — Data Design:** 5 internal data structures (ScanPayload, ValidationResult, SOSPayload, AnomalyScoreResult, FeatureMatrix), 2 global structures (GuardLocationState, RealtimeEventFeed), 2 temporary structures (offline queue, feature matrix), full 15-table database schema
@@ -127,11 +131,12 @@ All documents are stored in numbered folders. Click any document name to navigat
 
 > **The Work in Progress (WIP) document** is the interim academic report submitted to KCA University at the mid-project checkpoint. It consolidates all work completed to date into a single structured document following the KCA School of Technology WIP format.
 
-| Document | Version | Date | Status |
-|---|---|---|---|
-| [Rosevelt_WIP_22July2026.docx](./04-progress/Rosevelt_WIP_22July2026.docx) | v1.0 | 22 July 2026 | ✅ Submitted |
+| Document                                                   | Version | Date         | Status       |
+| ---------------------------------------------------------- | ------- | ------------ | ------------ |
+| [Rosevelt_WIP_Document.docx](./Rosevelt_WIP_Document.docx) | v1.0    | 22 July 2026 | ✅ Submitted |
 
 **What it contains:**
+
 - Title page, declaration (student + supervisor + dean signature blocks), acknowledgements
 - Abstract / Executive Summary (~800 words)
 - **Chapter 1 — Introduction:** Background (Rosevelt Security Services context), Problem Statement (5 problems with statistics), Scope, Proposed Solution (3 surfaces + 4 layers), Significance (3 levels), Research Objectives (5), System Objectives (5)
@@ -139,6 +144,23 @@ All documents are stored in numbered folders. Click any document name to navigat
 - **Chapter 3 — Methodology:** Target population, purposive sampling, semi-structured interviews, field observation, secondary research, Agile-Spiral hybrid (4 sprints per semester)
 - **Chapter 4 — System Requirements and Design Specifications:** System overview, architecture, technology stack table, Level 0 DFD, Level 1 DFD (6 sub-processes), scan validation pseudocode, anomaly detection pseudocode, 6 software components, guard patrol round flowchart (15 steps), entity table (12 entities), data dictionary, database storage analysis, UI design (input screens + output screens)
 - References (15) and Appendices (Interview Guide + Glossary)
+
+---
+
+### 📁 05 — Testing
+
+> **The System Test Plan** defines the validation strategy for the platform before deployment. It captures the test environment, scope, test cases, and acceptance criteria for the core user journeys and critical operational workflows.
+
+| Document                                                                     | Version | Date         | Status      |
+| ---------------------------------------------------------------------------- | ------- | ------------ | ----------- |
+| [Rosevelt_System_Test_Plan_v1.0.docx](./Rosevelt_System_Test_Plan_v1.0.docx) | v1.0    | 22 July 2026 | ✅ Prepared |
+
+**What it contains:**
+
+- Test scope, objectives, and assumptions for the full system
+- Functional test cases for patrol verification, incident reporting, SOS handling, and dashboard operations
+- Validation criteria for key workflows and business-critical features
+- Defect reporting expectations and sign-off readiness checks
 
 ---
 
@@ -182,18 +204,17 @@ November     Week 1–2    ████████████  Thesis document
 
 The following documents will be added to this repository as the project progresses:
 
-| Document | Target Date | Folder |
-|---|---|---|
-| System Test Plan | September 2026 | `05-testing/` |
-| ML Model Evaluation Report | October 2026 | `06-ml/` |
-| Security Audit Report (OWASP) | November 2026 | `07-security/` |
-| Guard User Manual | October 2026 | `08-user-guides/` |
-| Admin User Manual | October 2026 | `08-user-guides/` |
-| Client Portal Guide | October 2026 | `08-user-guides/` |
-| Technical Deployment Guide | October 2026 | `09-technical/` |
-| API Reference Document | October 2026 | `09-technical/` |
-| Supervisor Meeting Log | Ongoing | `10-academic/` |
-| Final Thesis / Project Report | November 2026 | `10-academic/` |
+| Document                      | Target Date   | Folder            |
+| ----------------------------- | ------------- | ----------------- |
+| ML Model Evaluation Report    | October 2026  | `06-ml/`          |
+| Security Audit Report (OWASP) | November 2026 | `07-security/`    |
+| Guard User Manual             | October 2026  | `08-user-guides/` |
+| Admin User Manual             | October 2026  | `08-user-guides/` |
+| Client Portal Guide           | October 2026  | `08-user-guides/` |
+| Technical Deployment Guide    | October 2026  | `09-technical/`   |
+| API Reference Document        | October 2026  | `09-technical/`   |
+| Supervisor Meeting Log        | Ongoing       | `10-academic/`    |
+| Final Thesis / Project Report | November 2026 | `10-academic/`    |
 
 ---
 
@@ -217,6 +238,6 @@ BSc Data Science, Year 3.2 — KCA University
 
 ---
 
-*This repository is maintained as part of a KCA University BSc Data Science capstone project. Documentation is updated progressively as the project advances through its six-month development cycle.*
+_This repository is maintained as part of a KCA University BSc Data Science capstone project. Documentation is updated progressively as the project advances through its six-month development cycle._
 
-*Last updated: 22 July 2026*
+_Last updated: 26 July 2026_
