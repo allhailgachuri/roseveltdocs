@@ -127,7 +127,24 @@ All documents are stored directly in the repository root and grouped below by pr
 
 ---
 
-### 📁 04 — Progress
+### 📁 04 — Build Plan
+
+> **The Build Plan** outlines the implementation roadmap for the whole Rosevelt system. It captures the phased development approach, major workstreams, delivery milestones, and the technical sequence for building the platform end to end.
+
+| Document                                                                     | Version | Date         | Status      |
+| ---------------------------------------------------------------------------- | ------- | ------------ | ----------- |
+| [Rosevelt_Build_Plan_v1.0 (1).docx](<./Rosevelt_Build_Plan_v1.0%20(1).docx>) | v1.0    | 26 July 2026 | ✅ Prepared |
+
+**What it contains:**
+
+- Overall system build strategy and implementation phases
+- Major development workstreams for frontend, backend, database, and ML components
+- Delivery milestones for core modules and integration points
+- Planning guidance for rollout, testing, and deployment readiness
+
+---
+
+### 📁 05 — Progress
 
 > **The Work in Progress (WIP) document** is the interim academic report submitted to KCA University at the mid-project checkpoint. It consolidates all work completed to date into a single structured document following the KCA School of Technology WIP format.
 
@@ -147,7 +164,7 @@ All documents are stored directly in the repository root and grouped below by pr
 
 ---
 
-### 📁 05 — Testing
+### 📁 06 — Testing
 
 > **The System Test Plan** defines the validation strategy for the platform before deployment. It captures the test environment, scope, test cases, and acceptance criteria for the core user journeys and critical operational workflows.
 
